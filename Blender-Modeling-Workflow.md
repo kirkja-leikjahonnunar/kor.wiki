@@ -22,6 +22,7 @@ Reference can be **any type of media that communicates the _next steps_ we need 
 
 Store any reference images into a [PrueRef](https://www.pureref.com/download.php) file in the `game object`'s folder. PurRef is an awesome reference image layout application that streamlines the image gathering and sorting process for digital artists of any kind. _(not sponsored)_. The app may be used for free, but please consider supporting the developers of this wonderful tool - https://www.pureref.com/download.php
 
+
 ## Box Model
 
 ### Modifiers
@@ -37,6 +38,7 @@ Store any reference images into a [PrueRef](https://www.pureref.com/download.php
   - Face select: **`[3]`**
 - Extrude: **`[E]`**
 - Loop Cut: **`[Ctrl]` + `[R]`**
+
 
 ## Vert Model
 ![image](https://user-images.githubusercontent.com/47279470/169632648-8f7715b6-1518-4e91-a6b7-bfc87df557c5.png)
@@ -55,6 +57,7 @@ Store any reference images into a [PrueRef](https://www.pureref.com/download.php
 ### Hotkeys
 - `Edit Mode` > `Vertex Selection` > Scale vertex radius: **`[Ctrl]` + `[A]`**
 
+
 ## Hi Poly Sculpt
 ### Hotkeys
 #### `Sculpt Mode`
@@ -62,6 +65,7 @@ Store any reference images into a [PrueRef](https://www.pureref.com/download.php
 - Push in: **`[Ctrl]` + `[LMB]` drag**
 - Smooth: **`[Shift]` + `[LMB]` drag**
 - Size Brush: **`[F]`**
+
 
 ## Lo Poly Retopo
 
@@ -74,6 +78,11 @@ Store any reference images into a [PrueRef](https://www.pureref.com/download.php
 ### Hotkeys
 - `Edit Mode` > `Vertex Selection` or > Extrude to mouse click _(vert & edge)_: **`[Ctrl]` + `[RMB]`**
 
+
+
+## Lo Poly Unwrap
+- Mark Seams
+
 ## Bake Hi Poly to Lo Poly
 - `Render Properties` tab
   - Render Engine: `Cycles`
@@ -81,5 +90,8 @@ Store any reference images into a [PrueRef](https://www.pureref.com/download.php
     - Bake Type: `Normal` or `Ambient Occlusion`
     - Selected to Active: **`🗹`**
 
-### Normal Map
-### AO (Ambient Occlusion)
+
+## Texture Paint
+### Material
+- Set up needed textures.
+- Color Grid _(the one with grid numbers)_
