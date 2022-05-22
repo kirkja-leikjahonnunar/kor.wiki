@@ -1,3 +1,7 @@
+# Blender
+- https://blender.org/download
+- https://github.com/nutti/Screencast-Keys/releases _(useful for screen casting)_
+
 ## Deliverables
 Static mesh and associated textures.
 
@@ -18,14 +22,13 @@ Reference can be **any type of media that communicates the _next steps_ we need 
 
 Store any reference images into a [PrueRef](https://www.pureref.com/download.php) file in the `game object`'s folder. PurRef is an awesome reference image layout application that streamlines the image gathering and sorting process for digital artists of any kind. _(not sponsored)_. The app may be used for free, but please consider supporting the developers of this wonderful tool - https://www.pureref.com/download.php
 
-# Blender
-- https://blender.org/download
-- https://github.com/nutti/Screencast-Keys/releases
-
 ## Box Model
+
 ### Modifiers
-- Mirror
-- Smooth
+- `Mirror`
+  - Clipping: **`🗹`** _(as needed)_
+  - Merge: `0.1 m`
+- `Smooth`
 
 ### Hotkeys
 #### `Edit Mode`
