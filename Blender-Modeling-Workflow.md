@@ -93,5 +93,10 @@ Store any reference images into a [PrueRef](https://www.pureref.com/download.php
 
 ## Texture Paint
 ### Material
-- Set up needed textures.
+- Set up needed textures:
+  - Base Color _(Albedo)_
+  - Ambient Occlusion
+  - Specular
+  - Roughness
+  - Normal
 - Color Grid _(the one with grid numbers)_
