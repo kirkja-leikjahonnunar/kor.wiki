@@ -93,6 +93,11 @@ Store any reference images into a [PrueRef](https://www.pureref.com/download.php
 
 ## Texture Paint
 ### Material
+How to set up **"layers"** when texture painting.
+
+![image](https://user-images.githubusercontent.com/47279470/169720649-e5c101c2-c830-4141-b5f0-9cfd9201e052.png)
+
+
 - Set up needed textures:
   - Base Color _(Albedo)_
   - Ambient Occlusion
